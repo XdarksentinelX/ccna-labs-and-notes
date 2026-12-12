@@ -211,7 +211,7 @@ Both devices successfully received their network configuration from the router.
 
 ### Client Configuration Screenshot
 
-![PC IP Configuration](SCREENSHOTS/3.IP-PCs.png)
+![PC IP Configuration](SCREENSHOTS/3.IP-PCS.png)
 
 ---
 
