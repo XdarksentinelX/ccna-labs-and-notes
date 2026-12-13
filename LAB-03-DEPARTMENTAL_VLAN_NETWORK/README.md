@@ -113,7 +113,7 @@ Each command creates a VLAN and assigns it a descriptive name.
 
 ### VLAN Configuration Screenshot
 
-![VLAN Configuration](SCREENSHOT/2.CONFIGURE_VLANs.png)
+![VLAN Configuration](SCREENSHOT/2.CONFIGURE_VLANS.png)
 
 ---
 
